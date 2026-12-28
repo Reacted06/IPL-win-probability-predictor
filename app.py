@@ -7,22 +7,49 @@ st.title("IPL Win Probability Predictor")
 
 teams = [
     "Chennai Super Kings",
+    "Deccan Chargers",
     "Delhi Capitals",
-    "Gujarat Titans",
+    "Delhi Daredevils",
+    "Kings XI Punjab",
     "Kolkata Knight Riders",
-    "Lucknow Super Giants",
     "Mumbai Indians",
-    "Punjab Kings",
     "Rajasthan Royals",
-    "Royal Challengers Bengaluru",
+    "Royal Challengers Bangalore",
     "Sunrisers Hyderabad",
 ]
 
 cities = [
-    "Ahmedabad", "Bangalore", "Bengaluru", "Chennai", "Delhi",
-    "Dharamsala", "Hyderabad", "Jaipur", "Kolkata", "Mohali",
-    "Mumbai", "Navi Mumbai", "Pune", "Visakhapatnam",
+    "Abu Dhabi",
+    "Ahmedabad",
+    "Bangalore",
+    "Bengaluru",
+    "Bloemfontein",
+    "Cape Town",
+    "Centurion",
+    "Chandigarh",
+    "Chennai",
+    "Cuttack",
+    "Delhi",
+    "Dharamsala",
+    "Durban",
+    "East London",
+    "Hyderabad",
+    "Indore",
+    "Jaipur",
+    "Johannesburg",
+    "Kimberley",
+    "Kolkata",
+    "Mohali",
+    "Mumbai",
+    "Nagpur",
+    "Port Elizabeth",
+    "Pune",
+    "Raipur",
+    "Ranchi",
+    "Sharjah",
+    "Visakhapatnam",
 ]
+
 
 @st.cache_resource
 def load_pipe():
